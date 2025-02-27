@@ -14,3 +14,10 @@ La respuesta a todas las siguientes cuestiones se encuentra en la página de la 
 - [¿Cuál es el número de fallos encontrados en el código original?](Documentaci%C3%B3n-del-Proceso-de-Pruebas#cual-es-el-numero-de-fallos-encontrados-en-el-codigo-original)
 - [¿El proceso de integración continua realizado ha sido de calidad?](Documentaci%C3%B3n-del-Proceso-de-Pruebas#el-proceso-de-integracion-continua-realizado-ha-sido-de-calidad)
 
+## **Autores**
+ 
+- Ibai Moya
+- Nicolás Pérez
+- Juan García
+- David Peñasco
+
