@@ -12,7 +12,7 @@ Los cuatro miembros del equipo hemos tratado de realizar el trabajo de la manera
 ### ¿Cuál es el número de fallos encontrados en el código original?
 ---
 
-En ninguna de las ejecuciones de las pruebas unitarias durante la integración continua se ha reportado ningún error, ya que cada vez que en todas las ejecuciones de _Java CI with Maven_ el output se ha mostrado con el estado _passing_. Si bien es cierto que cuando los tests unitarios fallaban por si mismos, la propia integración continua mostraba los errores.
+En ninguna de las ejecuciones de las pruebas unitarias durante la integración continua se ha reportado ningún error, ya que cada vez que en todas las ejecuciones de **_Java CI with Maven_** el output se ha mostrado con el estado _passing_. Si bien es cierto que cuando los tests unitarios fallaban por si mismos, la propia integración continua mostraba los errores.
 
 ### ¿El proceso de integración continua realizado ha sido de calidad? 
 ---
