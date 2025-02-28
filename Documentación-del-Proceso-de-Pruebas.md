@@ -11,6 +11,8 @@ Si, la calidad del conjunto de pruebas se garantiza mediante el uso de Junit5, q
 ### ¿Cuál es el esfuerzo invertido en realizar la actividad?
 ---
 
+El esfuerzo invertido no se puede medir en horas exactas, pero se puede observar en la cantidad de commits realizados, las discusiones en los issues y la colaboración en las pull requests dentro del repositorio.
+
 ### ¿Cuál es el número de fallos encontrados en el código original?
 ---
 
