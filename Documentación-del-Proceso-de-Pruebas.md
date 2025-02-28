@@ -1,7 +1,7 @@
 ### ¿Se ha realizado el trabajo en equipo?
 ---
 
-Los cuatro miembros del equipo hemos tratado de realizar el trabajo de la manera más equitativa posible, para ello hemos realizado 45 commits en el código adicionales a los originales (en el momento en que se está documentando, ya que debido a cambios menores el número se puede ver alterado),  aunque, tal y como se ha comentado en clase, solo es un valor aproximado del trabajo que ha realizado cada uno, ya que habría que tener en cuenta más factores.
+Los cuatro miembros del equipo hemos tratado de realizar el trabajo de la manera más equitativa posible, para ello hemos realizado 45 commits en el código adicionales a los originales y 11 revisiones en la wiki (en el momento en que se está documentando, ya que debido a cambios menores el número se puede ver alterado),  aunque, tal y como se ha comentado en clase, solo es un valor aproximado del trabajo que ha realizado cada uno, ya que habría que tener en cuenta más factores.
 La distribución de estos commits se puede ver en la siguiente imagen o en este [link](https://github.com/Nicop17/poolobject/graphs/contributors):
 
 ![Monitorización de los commits](https://github.com/Nicop17/poolobject/blob/master/images/Monitorizacion-commits.png)
