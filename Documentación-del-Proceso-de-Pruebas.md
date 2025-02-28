@@ -6,7 +6,7 @@ Los cuatro miembros del equipo hemos tratado de realizar el trabajo de la manera
 ### ¿Tiene calidad el conjunto de pruebas disponibles?
 ---
 
-Si, la calidad del conjunto de pruebas se garantiza mediante el uso de Junit5, qu. Se han diseñado pruebas unitarias para cubrir distintos escenarios de uso del pool Object incluyendo la adquisición y liberación de objetos. Además, la integración de codecov nos ha permitido medir la cobertura del código.
+Si, la calidad del conjunto de pruebas se garantiza mediante el uso de Junit5. Se han diseñado pruebas unitarias para cubrir distintos escenarios de uso del _Pool Object_ incluyendo la adquisición y liberación de objetos. Además, la integración de Codecov nos ha permitido medir la cobertura del código.
 
 ### ¿Cuál es el esfuerzo invertido en realizar la actividad?
 ---
