@@ -1,7 +1,10 @@
 ### ¿Se ha realizado el trabajo en equipo?
 ---
 
-Los cuatro miembros del equipo hemos tratado de realizar el trabajo de la manera más equitativa posible, para ello hemos realizado -- commits,  aunque, tal y como se ha comentado en clase, solo es un valor aproximado del trabajo que ha realizado cada uno, ya que habría que tener en cuenta más factores.
+Los cuatro miembros del equipo hemos tratado de realizar el trabajo de la manera más equitativa posible, para ello hemos realizado 42 commits en el código adicionales a los originales,  aunque, tal y como se ha comentado en clase, solo es un valor aproximado del trabajo que ha realizado cada uno, ya que habría que tener en cuenta más factores.
+La distribución de estos commits se puede ver en la siguiente imagen:
+
+![Monitorización de los commits](https://github.com/Nicop17/poolobject/blob/master/images/Monitorizacion-commits.png)
 
 ### ¿Tiene calidad el conjunto de pruebas disponibles?
 ---
