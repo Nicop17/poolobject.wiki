@@ -7,7 +7,7 @@
 | **Interpretación** | A mayor número de lenguajes soportados, mayor versatilidad. |
 | **Tipo escala** | Nominal. |
 | **Tipo medida** | Característica técnica. |
-| **Fuente de medición** | Documentación del proveedor y pruebas empíricas. |
+| **Fuente de medición** | Documentación del proveedor o informacion publicada en su pagina web. |
 
 | Integración con repositorios de gestión de proyectos| |
 |--------------------------------|--------------------------|
@@ -17,7 +17,7 @@
 | **Interpretación** | Mayor compatibilidad indica una mejor integración en el flujo de trabajo del desarrollo. |
 | **Tipo escala** | Nominal. |
 | **Tipo medida** | Característica técnica. |
-| **Fuente de medición** | Documentación del proveedor y pruebas. |
+| **Fuente de medición** | Documentación del proveedor o informacion publicada en su pagina web. |
 
 | Herramienta independiente o solo accesible desde servicio en la nube | |
 |--------------------------------|--------------------------|
