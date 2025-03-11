@@ -1,5 +1,5 @@
 
-| **Nombre medida 1**  | Lenguajes de programación sobre los que trabajan  |
+| **Nombre medida 1**  | _Lenguajes de programación sobre los que trabajan_  |
 |--------------------------------|--------------------------|
 | **Propósito** | Determinar la compatibilidad de la herramienta con los lenguajes utilizados en el proyecto. |
 | **Método de aplicación** | Revisión de la documentación oficial y pruebas con código de diferentes lenguajes. |
@@ -11,7 +11,7 @@
 
 <br>
 
-| **Nombre medida 2** | Integración con repositorios de gestión de proyectos |
+| **Nombre medida 2** | _Integración con repositorios de gestión de proyectos_ |
 |--------------------------------|--------------------------|
 | **Propósito** | Evaluar la facilidad de integración con plataformas de control de versiones. |
 | **Método de aplicación** | Verificación en la documentación y pruebas de integración. |
@@ -23,7 +23,7 @@
 
 <br>
 
-| **Nombre medida 3** | Herramienta independiente o solo accesible desde servicio en la nube |
+| **Nombre medida 3** | _Herramienta independiente o solo accesible desde servicio en la nube_ |
 |--------------------------------|--------------------------|
 | **Propósito** | Evaluar la flexibilidad de uso en entornos locales y en la nube. |
 | **Método de aplicación** | Análisis de la documentación del proveedor. |
@@ -35,7 +35,7 @@
 
 <br>
 
-| **Nombre medida 4** | Número de métricas de código que calcula |
+| **Nombre medida 4** | _Número de métricas de código que calcula_ |
 |--------------------------------|--------------------------|
 | **Propósito**        | Evaluar cuántas métricas de calidad de código calcula la herramienta, considerando aspectos como líneas de código, errores, vulnerabilidades, cobertura o duplicaciones. |
 | **Método de aplicación** | Contar el número de métricas soportadas por la herramienta y compararlo con el número total de métricas estándares. |
@@ -47,7 +47,7 @@
 
 <br>
 
-| Nombre medida 5      | Número de características ISO/IEC 25000 |
+| Nombre medida 5      | _Número de características ISO/IEC 25000_ |
 |----------------------|---------------------------------------------------|
 | **Propósito**        | Medir en qué grado la herramienta evalúa las características de calidad del software establecidas en la norma ISO/IEC 25000 (fiabilidad, seguridad, mantenibilidad, etc.). |
 | **Método de aplicación** | Contar el número de características ISO/IEC 25000 analizadas por la herramienta y compararlas con el total definido en la norma. |
@@ -59,7 +59,7 @@
 
 <br>
 
-| Nombre medida 6      | Configuración de reglas/issue/heurísticas de calidad |
+| Nombre medida 6      | _Configuración de reglas/issue/heurísticas de calidad_ |
 |----------------------|--------------------------------------------------|
 | **Propósito**        | Evaluar si la herramienta permite personalizar reglas de calidad, detección de issues y heurísticas de análisis de código. |
 | **Método de aplicación** | Verificar si la herramienta permite personalización total, parcial o nula en las reglas de calidad. |
@@ -71,60 +71,60 @@
 
 <br>
 
-| Nombre medida 7     | 						  |
+| Nombre medida 7     | _Exportación de resultados (cvs/html/xml)_ |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| **Propósito**            | Evaluar la versatilidad de la herramienta al permitir la exportación de ficheros en diferentes formatos. |
+| **Método de aplicación** | Revisar la documentación oficial para verificar qué formatos de exportación soporta (csv, html, xml u otros.). |
+| **Medición fórmula**     | X = A / B <br> A = Número de formatos de exportación soportados (csv, html, xml, etc.) <br> B = Número total de formatos considerados. |
+| **Interpretación**       | 0 ≤ X ≤ 1 <br> Cuanto más cercano a 1, mayor versatilidad en la exportación de informes. |
+| **Tipo escala**          | Relativa |
+| **Tipo medida**          | X = count / count <br> (A = count, B = count) |
+| **Fuente de medición**   | Documentación oficial de la herramienta y pruebas reales de exportación. |
 
 <br>
 
-| Nombre medida 8     | 						  |
+| Nombre medida 8     |  _Número de indicadores gráficos con los que trabaja_ |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| **Propósito**            | Evaluar la variedad de gráficos o representaciones visuales que ofrece la herramienta. |
+| **Método de aplicación** | Contar el número de indicadores gráficos que ofrece la herramienta y compararlos con el número contemplado como referencia. |
+| **Medición fórmula**     | X = A / B <br> A = Número de tipos de gráficos soportados <br> B = Número total de tipos de gráficos contemplados como referencia |
+| **Interpretación**       | 0 ≤ X ≤ 1 <br> Cuanto más se acerque a 1, mayor variedad de indicadores gráficos ofrece la herramienta. |
+| **Tipo escala**          | Relativa |
+| **Tipo medida**          | X = count / count <br> (A = count, B = count) |
+| **Fuente de medición**   | Documentación oficial, pruebas prácticas y revisión de la interfaz de la herramienta. |
 
 <br>
 
-| Nombre medida 9     | 						  |
+| Nombre medida 9     | _Analiza la deuda técnica (sí / no)_ |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| **Propósito**            | Determinar si la herramienta cuenta con funcionalidades específicas para medir o estimar la deuda técnica en el código. |
+| **Método de aplicación** | Consultar la documentación oficial de la herramienta y realizar pruebas en proyectos para verificar si existe algún indicador o reporte específico sobre deuda técnica. |
+| **Medición fórmula** | X = 1 si la herramienta analiza y reporta deuda técnica <br> X = 0 si no la analiza |
+| **Interpretación**   | X = 1: Indica que la herramienta proporciona información sobre la deuda técnica. <br>X = 0: Indica que no ofrece esta funcionalidad. |
+| **Tipo escala**          | Nominal |
+| **Tipo medida**          | Variable booleana (0/1) |
+| **Fuente de medición** | Documentación oficial de la herramienta y resultados de pruebas de análisis. |
 
 <br>
 
-| Nombre medida 10     | 						  |
+| Nombre medida 10     | _Gestiona las revisiones manuales y falsos positivos detectados por la aplicación (sí / no)_ |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| **Propósito**            |                      |
+| **Método de aplicación** |                      |
+| **Medición fórmula**     |                      |
+| **Interpretación**       |                      |
+| **Tipo escala**          |                      |
+| **Tipo medida**          |                      |
+| **Fuente de medición**   |                      |
 
 <br>
 
-| Nombre medida 11     | 						  |
+| Nombre medida 11     | _Tipo de licencia tiene la aplicación_ |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| **Propósito**            |                      |
+| **Método de aplicación** |                      |
+| **Medición fórmula**     |                      |
+| **Interpretación**       |                      |
+| **Tipo escala**          |                      |
+| **Tipo medida**          |                      |
+| **Fuente de medición**   |                      |
