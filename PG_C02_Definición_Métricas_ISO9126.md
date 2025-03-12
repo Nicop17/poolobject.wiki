@@ -109,13 +109,13 @@
 
 | Nombre medida 10     | _Gestiona las revisiones manuales y falsos positivos detectados por la aplicación (sí / no)_ |
 |----------------------|--------------------------|
-| **Propósito**            |                      |
-| **Método de aplicación** |                      |
-| **Medición fórmula**     |                      |
-| **Interpretación**       |                      |
-| **Tipo escala**          |                      |
-| **Tipo medida**          |                      |
-| **Fuente de medición**   |                      |
+| **Propósito**            | Verificar si la herramienta permite la gestión manual de revisiones de código y la identificación o eliminación de falsos positivos detectados durante el análisis.|
+| **Método de aplicación** |Observar si la herramienta ofrece funcionalidades para que los usuarios marquen manualmente los falsos positivos o gestionen revisiones posteriores al análisis automático.|
+| **Medición fórmula**     |X = (True/False)|
+| **Interpretación**       |True si la herramienta permite gestionar revisiones manuales y falsos positivos. False si no ofrece estas funcionalidades.|
+| **Tipo escala**          |Nominal|
+| **Tipo medida**          | X=Boolean |
+| **Fuente de medición**   |Manual de la herramienta / Funcionalidad observada en la herramienta|
 
 <br>
 
