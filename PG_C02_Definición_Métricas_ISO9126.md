@@ -3,10 +3,10 @@
 |--------------------------------|--------------------------|
 | **Propósito** | Determinar la compatibilidad de la herramienta con los lenguajes utilizados en el proyecto. |
 | **Método de aplicación** | Revisión de la documentación oficial y pruebas con código de diferentes lenguajes. |
-| **Medición fórmula** | Listado de lenguajes soportados. |
-| **Interpretación** | A mayor número de lenguajes soportados, mayor versatilidad. |
-| **Tipo escala** | Nominal. |
-| **Tipo medida** | Característica técnica. |
+| **Medición fórmula** | X = A  <br> A = Número de lenguajes soportados |
+| **Interpretación** | X ≥ 0 <br> Cuanto mayor sea el valor de X, mayor compatibilidad |
+| **Tipo escala** | Absoluta |
+| **Tipo medida** | X = count <br> A = count |
 | **Fuente de medición** | Documentación del proveedor o información publicada en su página web. |
 
 <br>
@@ -15,10 +15,10 @@
 |--------------------------------|--------------------------|
 | **Propósito** | Evaluar la facilidad de integración con plataformas de control de versiones. |
 | **Método de aplicación** | Verificación en la documentación y pruebas de integración. |
-| **Medición fórmula** | Lista de repositorios compatibles. |
-| **Interpretación** | Mayor compatibilidad indica una mejor integración en el flujo de trabajo del desarrollo. |
-| **Tipo escala** | Nominal. |
-| **Tipo medida** | Característica técnica. |
+| **Medición fórmula** | X = A  <br> A = Número de plataformas compatibles |
+| **Interpretación** | X ≥ 0 <br> Cuanto mayor sea X, mayor integración |
+| **Tipo escala** | Absoluta |
+| **Tipo medida** | X = count <br> A = count |
 | **Fuente de medición** | Documentación del proveedor o información publicada en su página web. |
 
 <br>
@@ -27,10 +27,10 @@
 |--------------------------------|--------------------------|
 | **Propósito** | Evaluar la flexibilidad de uso en entornos locales y en la nube. |
 | **Método de aplicación** | Análisis de la documentación del proveedor. |
-| **Medición fórmula** | Binario (1 = solo cloud, 0 = independiente o híbrido). |
+| **Medición fórmula** | X = 0 (solo cloud) <br> X = 1 (independiente o híbrido) |
 | **Interpretación** | Las herramientas independientes ofrecen mayor control, mientras que las cloud facilitan la escalabilidad. |
-| **Tipo escala** | Nominal. |
-| **Tipo medida** | Modalidad de despliegue. |
+| **Tipo escala** | Binaria |
+| **Tipo medida** | X = 0 o 1 |
 | **Fuente de medición** | Documentación del proveedor. |
 
 <br>
@@ -39,10 +39,10 @@
 |--------------------------------|--------------------------|
 | **Propósito**        | Evaluar cuántas métricas de calidad de código calcula la herramienta, considerando aspectos como líneas de código, errores, vulnerabilidades, cobertura o duplicaciones. |
 | **Método de aplicación** | Contar el número de métricas soportadas por la herramienta y compararlo con el número total de métricas estándares. |
-| **Medición, fórmula** | X = A / B  <br> A = Número de métricas soportadas <br> B = Número total de métricas reconocidas en el sector |
-| **Interpretación**   | 0 ≤ X ≤ 1 <br> Cuanto más cercano a 1, mayor capacidad de análisis de métricas. |
-| **Tipo de escala**   | Relativa |
-| **Tipo de medida**   | X = count/count  <br> A = count <br> B = count |
+| **Medición, fórmula** | X = A <br> A = Número de métricas soportadas |
+| **Interpretación**   | X ≥ 0 <br> Cuanto mayor sea X, mayor análisis de métricas |
+| **Tipo de escala**   | Absoluta |
+| **Tipo de medida**   | X = count <br> A = count |
 | **Fuente de medición** | Documentación oficial de la herramienta, estándares de métricas de calidad de código como ISO/IEC y SQALE. |
 
 <br>
@@ -51,10 +51,10 @@
 |----------------------|---------------------------------------------------|
 | **Propósito**        | Medir en qué grado la herramienta evalúa las características de calidad del software establecidas en la norma ISO/IEC 25000 (fiabilidad, seguridad, mantenibilidad, etc.). |
 | **Método de aplicación** | Contar el número de características ISO/IEC 25000 analizadas por la herramienta y compararlas con el total definido en la norma. |
-| **Medición, fórmula** | X = A / B  <br> A = Número de características ISO/IEC 25000 soportadas <br> B = Número total de características en la norma. |
-| **Interpretación**   | 0 ≤ X ≤ 1 <br> Cuanto más cercano a 1, mayor cobertura de la norma ISO/IEC 25000. |
-| **Tipo de escala**   | Relativa |
-| **Tipo de medida**   | X = count/count  <br> A = count <br> B = count |
+| **Medición, fórmula** | X = A <br> A = Número de características ISO/IEC 25000 soportadas |
+| **Interpretación**   | X ≥ 0 <br> Cuanto mayor sea X, mayor cobertura de la norma ISO/IEC 25000 |
+| **Tipo de escala**   | Absoluta |
+| **Tipo de medida**   | X = count <br> A = count |
 | **Fuente de medición** | Documentación de la herramienta, especificación de la norma ISO/IEC 25000. |
 
 <br>
@@ -63,10 +63,10 @@
 |----------------------|--------------------------------------------------|
 | **Propósito**        | Evaluar si la herramienta permite personalizar reglas de calidad, detección de issues y heurísticas de análisis de código. |
 | **Método de aplicación** | Verificar si la herramienta permite personalización total, parcial o nula en las reglas de calidad. |
-| **Medición, fórmula** | X = 1 (configuración total) <br> X = 0.5 (configuración parcial) <br> X = 0 (sin configuración) |
-| **Interpretación**   | 0 = No permite configuración <br> 0.5 = Permite configuración parcial <br> 1 = Permite configuración completa de reglas y heurísticas |
-| **Tipo de escala**   | Nominal / Ordinal |
-| **Tipo de medida**   | Binaria / Ordinal |
+| **Medición, fórmula** | X = 0 (sin configuración) <br> X = 1 (configuración total) |
+| **Interpretación**   | 0 = No se pueden modificar ni personalizar reglas <br> 1 = Se pueden configurar las reglas, issues y heurísticas |
+| **Tipo de escala**   | Binaria |
+| **Tipo de medida**   | X = 0 o 1|
 | **Fuente de medición** | Documentación oficial de la herramienta, pruebas de configuración en el sistema. |
 
 <br>
@@ -75,10 +75,10 @@
 |----------------------|--------------------------|
 | **Propósito**            | Evaluar la versatilidad de la herramienta al permitir la exportación de ficheros en diferentes formatos. |
 | **Método de aplicación** | Revisar la documentación oficial para verificar qué formatos de exportación soporta (csv, html, xml u otros.). |
-| **Medición fórmula**     | X = A / B <br> A = Número de formatos de exportación soportados (csv, html, xml, etc.) <br> B = Número total de formatos considerados. |
-| **Interpretación**       | 0 ≤ X ≤ 1 <br> Cuanto más cercano a 1, mayor versatilidad en la exportación de informes. |
-| **Tipo escala**          | Relativa |
-| **Tipo medida**          | X = count / count <br> (A = count, B = count) |
+| **Medición fórmula**     | X = A <br> A = Número de formatos de exportación soportados (csv, html, xml, etc.) |
+| **Interpretación**       | X ≥ 0 <br> Cuanto mayor sea X, mayor versatilidad en la exportación de informes |
+| **Tipo de escala**   | Absoluta |
+| **Tipo de medida**   | X = count <br> A = count |
 | **Fuente de medición**   | Documentación oficial de la herramienta y pruebas reales de exportación. |
 
 <br>
@@ -87,10 +87,10 @@
 |----------------------|--------------------------|
 | **Propósito**            | Evaluar la variedad de gráficos o representaciones visuales que ofrece la herramienta. |
 | **Método de aplicación** | Contar el número de indicadores gráficos que ofrece la herramienta y compararlos con el número contemplado como referencia. |
-| **Medición fórmula**     | X = A / B <br> A = Número de tipos de gráficos soportados <br> B = Número total de tipos de gráficos contemplados como referencia |
-| **Interpretación**       | 0 ≤ X ≤ 1 <br> Cuanto más se acerque a 1, mayor variedad de indicadores gráficos ofrece la herramienta. |
-| **Tipo escala**          | Relativa |
-| **Tipo medida**          | X = count / count <br> (A = count, B = count) |
+| **Medición fórmula**     | X = A <br> A = Número de tipos de gráficos soportados |
+| **Interpretación**       | X ≥ 0 <br> Cuanto mayor sea X, mayor variedad de indicadores gráficos ofrece la herramienta |
+| **Tipo de escala**   | Absoluta |
+| **Tipo de medida**   | X = count <br> A = count |
 | **Fuente de medición**   | Documentación oficial, pruebas prácticas y revisión de la interfaz de la herramienta. |
 
 <br>
@@ -100,9 +100,9 @@
 | **Propósito**            | Determinar si la herramienta cuenta con funcionalidades específicas para medir o estimar la deuda técnica en el código. |
 | **Método de aplicación** | Consultar la documentación oficial de la herramienta y realizar pruebas en proyectos para verificar si existe algún indicador o reporte específico sobre deuda técnica. |
 | **Medición fórmula** | X = 1 si la herramienta analiza y reporta deuda técnica <br> X = 0 si no la analiza |
-| **Interpretación**   | X = 1: Indica que la herramienta proporciona información sobre la deuda técnica. <br>X = 0: Indica que no ofrece esta funcionalidad. |
-| **Tipo escala**          | Nominal |
-| **Tipo medida**          | Variable booleana (0/1) |
+| **Interpretación**   | X = 1: Indica que la herramienta proporciona información sobre la deuda técnica <br> X = 0: Indica que no ofrece esta funcionalidad |
+| **Tipo escala**          | Binaria |
+| **Tipo medida**          | X = 0 o 1 |
 | **Fuente de medición** | Documentación oficial de la herramienta y resultados de pruebas de análisis. |
 
 <br>
