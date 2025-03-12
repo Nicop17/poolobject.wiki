@@ -121,10 +121,10 @@
 
 | Nombre medida 11     | _Tipo de licencia tiene la aplicación_ |
 |----------------------|--------------------------|
-| **Propósito**            |                      |
-| **Método de aplicación** |                      |
-| **Medición fórmula**     |                      |
-| **Interpretación**       |                      |
-| **Tipo escala**          |                      |
-| **Tipo medida**          |                      |
-| **Fuente de medición**   |                      |
+| **Propósito**            | Determinar qué tipo de licencia tiene la herramienta, especialmente si es de código abierto o con una licencia propietaria. |
+| **Método de aplicación** |Consultar la documentación de la herramienta o el sitio web oficial para identificar el tipo de licencia bajo el cual se distribuye.|
+| **Medición fórmula**     |X=(Open Source / Proprietary)|
+| **Interpretación**       |Open Source si la herramienta tiene licencia de código abierto. Proprietary si la herramienta tiene licencia propietaria.|
+| **Tipo escala**          |Nominal|
+| **Tipo medida**          |x=Categoría|
+| **Fuente de medición**   |Manual de la herramienta / Página oficial de la herramienta|
