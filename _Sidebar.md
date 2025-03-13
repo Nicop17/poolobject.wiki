@@ -1,5 +1,7 @@
 ### PG_C01 PG_C01_ProcesoPruebas
 * [Enunciado](https://github.com/Nicop17/poolobject/wiki/PG_C01_ProcesoPruebas)
+* [Enunciado](https://github.com/Nicop17/poolobject/wiki/PG_C01_ProcesoPruebas#cuestiones)
+
 
 
 ### PG_C02 Caracterización de aplicaciones de código con Formato ISO 9126
