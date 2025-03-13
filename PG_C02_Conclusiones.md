@@ -1,5 +1,13 @@
 ## Conclusiones SonarQube
+SonarQube es una herramienta de análisis de código avanzada que destaca frente a otras soluciones similares por su capacidad de configuración y personalización. Permite ajustar diversos parámetros de análisis y definir reglas personalizadas para evaluar la calidad del código de manera más precisa.
 
+La herramienta genera automáticamente issues identificando problemas específicos en el código, su origen y ubicación, proporcionando explicaciones detalladas para su resolución. Esto facilita la detección y corrección de errores durante el desarrollo.
+
+Cuenta con una interfaz gráfica intuitiva que permite visualizar y comparar métricas clave, lo que facilita el seguimiento del estado del proyecto a lo largo del tiempo. Esto ayuda a los equipos a identificar tendencias y mejorar la calidad del software de forma progresiva.
+
+Además, ofrece integración con analizadores externos y la posibilidad de incluir badges en los repositorios compatibles, mejorando la visibilidad del estado del código en entornos colaborativos.
+
+Por último, SonarQube soporta 33 lenguajes de programación y se integra con 7 plataformas de control de versiones, ofreciendo una solución versátil y adaptable a distintos entornos de desarrollo.
 
 ## Conclusiones Codebeat
 
