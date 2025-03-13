@@ -42,3 +42,8 @@ En conclusión, Codacy es una solución robusta para el análisis estático de c
 
 
 ## Conclusión de general 
+Tras analizar las distintas herramientas, concluimos que SonarQube es la más completa. Aunque no soporta tantos lenguajes como Codacy, destaca por su mayor integración con repositorios de gestión de proyectos, lo que la hace más útil en entornos colaborativos. Además, es accesible tanto en la nube como de manera local, ofreciendo flexibilidad según las necesidades del proyecto.
+
+SonarQube también sobresale en la parte visual, con una amplia variedad de indicadores gráficos que facilitan la comprensión de las métricas. A diferencia de otras herramientas, permite la exportación de resultados en varios formatos, lo que la convierte en una opción más versátil.
+
+En resumen, SonarQube es la herramienta más adaptable, adecuada para proyectos de diferentes tamaños y complejidades, y sus recursos visuales y de exportación mejoran el análisis y la gestión de la calidad del código.
