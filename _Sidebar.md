@@ -1,6 +1,6 @@
 ### PG_C01 PG_C01_ProcesoPruebas
 * [Enunciado](https://github.com/Nicop17/poolobject/wiki/PG_C01_ProcesoPruebas)
-* [Enunciado](https://github.com/Nicop17/poolobject/wiki/PG_C01_ProcesoPruebas#cuestiones)
+* [Cuestiones](https://github.com/Nicop17/poolobject/wiki/PG_C01_ProcesoPruebas#cuestiones)
 
 
 
