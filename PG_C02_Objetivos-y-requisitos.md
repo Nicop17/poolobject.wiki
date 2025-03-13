@@ -16,6 +16,12 @@
 * Code Climate https://codeclimate.com/
 * Sonar Qube https://www.sonarqube.org/ 
 
+## Personas asignadas a cada herramienta
+* Nicolás Pérez: Codacy
+* Ibai Moya: Codebeat
+* Juan García: Code Climate
+* David Peñasco: Sonar Qube
+
 ## Dinámica de la actividad
 * Cada estudiante o grupo de estudiantes eligirá una aplicación para evaluar
 * De manera colaborativa en la wiki se definirán un conjunto de métricas. Los estudiantes acordarán la finalización de este documento.
