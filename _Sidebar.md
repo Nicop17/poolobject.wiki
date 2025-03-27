@@ -3,7 +3,7 @@
 * [Cuestiones](https://github.com/Nicop17/poolobject/wiki/PG_C01_ProcesoPruebas#cuestiones)
 
 
-
+***
 ### PG_C02 Caracterización de aplicaciones de código con Formato ISO 9126
 * [Objetivos y requisitos](https://github.com/Nicop17/poolobject/wiki/PG_C02_Objetivos-y-requisitos)
 * [Enunciado](https://github.com/Nicop17/poolobject/wiki/PG_C02_Enunciado)
