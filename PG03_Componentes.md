@@ -9,6 +9,6 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | Alumno1/Grupo1   | Componente 13                                        |              |
 | Alumno1/Grupo1   | Componente 14                                        |              |
 |------------------|------------------------------------------------------|--------------|
-|                  | Suma total de TLLOC                                  |              |
+|                  | Suma total de TLOC                                  |              |
 
 
