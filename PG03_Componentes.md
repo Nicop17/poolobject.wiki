@@ -3,8 +3,8 @@ En este apartado se recogen la temática de los componentes/aplicaciones softwar
 La tabla se tiene que rellenar con los datos concretos de los resultados de cada estudiante o grupo de estudiantes
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLOC totales|
-|------------------|------------------------------------------------------|--------------|
-| Alumno1/Grupo1   | Componente 11                                        |              |
+|:------------------:|:------------------------------------------------------:|:--------------:|
+| Ibai Moya Aroz   | DeltaChat: Aplicación de mensajería instantánea para Android basada en correo electrónico |              |
 | Alumno1/Grupo1   | Componente 12                                        |              |
 | Alumno1/Grupo1   | Componente 13                                        |              |
 | Alumno1/Grupo1   | Componente 14                                        |              |
