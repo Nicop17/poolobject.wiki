@@ -5,7 +5,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | Nombre apellidos | Descripción del componente/aplicación                | TLOC totales|
 |:------------------:|:------------------------------------------------------:|:--------------:|
 | Ibai Moya Aroz   | DeltaChat: Aplicación de mensajería instantánea para Android basada en correo electrónico |              |
-| Alumno1/Grupo1   | Componente 12                                        |              |
+| Nicolás Pérez Ibáñez   | Jitsi Desktop: Aplicación gratuita y de código abierto para comunicación por audio, vídeo y chat, compatible con protocolos como SIP, XMPP/Jabber, IRC, entre otros.                                        | 8444             |
 | Alumno1/Grupo1   | Componente 13                                        |              |
 | Alumno1/Grupo1   | Componente 14                                        |              |
 |------------------|------------------------------------------------------|--------------|
