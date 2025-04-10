@@ -8,7 +8,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |            | Q1      | Q3     | Q1      | Q3     | Q1      | Q3     | Q1      | Q3     |
 | DeltaChat | 0 | 0 | 1 | 9 | 7 | 53 | 151 | 1634 |
 | Jitsi | 0 | 0 | 0 | 0 | 0 | 0,5 | 8444 | 8444 |
-| ChatKit |  |  |  |  |  |  | |  |
+| ChatKit | 0 | 0 | 0 | 4 | 0 | 47 | 489 | 5367 |
 
 
 
@@ -23,7 +23,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |          | Q1   | Q3  | Q1   | Q3  | Q1  | Q3  | Q1   | Q3  | Q1     | Q3  | Q1  | Q3  | Q1  | Q3  | Q1  | Q3  |
 | DeltaChat | 3 | 16 | 3 | 14 | 1 | 5 | 0 | 0 | 1 | 2 | 0 | 1 | 0 | 0 | 15 | 100 |
 | Jitsi | 4    | 21,75 | 2    | 8,75 | 0   | 1   | 0    | 0   | 1      | 1   | 0   | 0   | 0   | 0   | 34,5 | 190  |
-| ChatKit |         |         |         |         |         |         |          |
+| ChatKit |     2    |    20     |    2     |    17     |    1     |    6     |     0     |  0 | 0 | 1 | 1 | 2 | 0 | 1 | 11 | 112 |
        
 
 **Lorenz y Kidd** Tamaño por clases
@@ -33,7 +33,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |          | Q1  | Q3  | Q1  | Q3  | Q1   | Q3  | Q1  | Q3  | Q1  | Q3  | Q1   | Q3  | Q1  | Q3  | Q1  | Q3  | Q1  | Q3  | Q1   | Q3  |
 | DeltaChat | 1 | 7 | 2 | 8 | 1 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 10 | 3 | 34,75 | 15 | 100 |
 | Jitsi    | 1,25| 7,5 | 1,25| 8   | 1    | 5,75| 0   | 0   | 0   | 0   | 0    | 0   | 0   | 0   | 2   | 8   | 8   | 40  | 34,5 | 190 |
-| ChatKit |         |         |         |         |         |         |          |
+| ChatKit |1|14|1|11|1|6|0|0|0|0|0|0|0|0|4|18|5|34|11|112|
   
 
 ### Métricas de métodos
@@ -43,6 +43,6 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |           | Q1 | Q3 | Q1 | Q3 |
 | DeltaChat | 1 | 2 | 3 | 9  |
 | Jitsi     | 1 | 3 | 4 | 14 |
-| ChatKit   |          |          |
+| ChatKit   |1|1|11|112|
 
 
