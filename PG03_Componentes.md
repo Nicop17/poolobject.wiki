@@ -7,7 +7,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | Ibai Moya Aroz | [**DeltaChat**](https://github.com/deltachat/deltachat-android): Aplicación de mensajería instantánea para Android basada en correo electrónico | 1634 |
 | Nicolás Pérez Ibáñez   | [**Jitsi Desktop**](https://github.com/jitsi/jitsi): Aplicación gratuita y de código abierto para comunicación por audio, vídeo y chat, compatible con protocolos como SIP, XMPP/Jabber, IRC, entre otros. | 8444 |
 | Alumno1/Grupo1   | Componente 13                                        |              |
-|------------------|------------------------------------------------------|------------|
+|------------------|------------------------------------------------------|-----|
 |                  | Suma total de TLOC                                  |              |
 
 
