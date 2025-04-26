@@ -26,8 +26,8 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|     exceso de comentarios       |     clase      |      com.chess.engine.bitboards.chessBitSet.java       |    line 4-38      |         Visto en codigo                |        PMD            |
+|     Large Class       |      Clase     |       com.chess.pgn.PGNUtilities.java      |     line 1-298     |           Visto en código              |          PMD          |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -37,7 +37,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
+|      God Class      |     Clase	      |       PGNUtilities      |      Conjunto completo de la clase    |           WMC ATFD TCC              |           PMD         |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -50,7 +50,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
+|      Duplicated Code      |      Método	     |     /src/com/chess/engine/bitboards/BitBoard.java        |     1077-1165     |            VG, LC             |          PMD          |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -75,7 +75,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
+|      dataclass	      |     clase      |      com.chess.engine.classic.board.MoveTransition       |     line 5     |           WMC, LCOM y NOA              |         PMD           |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -99,7 +99,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
+|      Message Chains      |      Clase     |      com.chess.engine.classic.board.boardUtils       |    93-122      |            CBO, RPC             |         PMD           |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
