@@ -26,9 +26,9 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|     exceso de comentarios       |     clase      |      com.chess.engine.bitboards.chessBitSet.java       |    line 4-38      |         Visto en codigo                |        PMD            |
-|     Large Class       |      Clase     |       com.chess.pgn.PGNUtilities.java      |     line 1-298     |           Visto en código              |          PMD          |
-|            |           |             |          |                         |                    |
+|     Comments   |     Clase      |      [ChessBitSet](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/ChessBitSet.java#L4)     |  4-38      |         Visto en codigo                |        PMD            |
+|     Large Class       |      Clase     |       [PGNUtilities](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/pgn/PGNUtilities.java#L1)      |   1-298     |   Visto en código        |          PMD          |
+| Long Method           |    Método       | [BitBoard.calculateBishopLegals()](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoard.java#L986)            |  986–1067        |   CyclomaticComplexity=14   | PMD          |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -37,7 +37,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|      God Class      |     Clase	      |       PGNUtilities      |      Conjunto completo de la clase    |           WMC ATFD TCC              |           PMD         |
+|      God Class      |     Clase	      |       [PGNUtilities](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/pgn/PGNUtilities.java#L1)      |      Conjunto completo de la clase    |           WMC ATFD TCC              |           PMD         |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -50,7 +50,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|      Duplicated Code      |      Método	     |     /src/com/chess/engine/bitboards/BitBoard.java        |     1077-1165     |            VG, LC             |          PMD          |
+|      Duplicated Code      |      Método	     |     [BitBoard.calculateKnightLegals()](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoard.java#L1077)        |     1077-1165     |            VG, LC             |          PMD          |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -75,7 +75,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|      dataclass	      |     clase      |      com.chess.engine.classic.board.MoveTransition       |     line 5     |           WMC, LCOM y NOA              |         PMD           |
+|      Data Class	      |     Clase      |      [MoveTransition](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/MoveTransition.java#L5)       |    5     |           WMC, LCOM y NOA              |         PMD           |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -99,8 +99,8 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|      Message Chains      |      Clase     |      com.chess.engine.classic.board.boardUtils       |    93-122      |            CBO, RPC             |         PMD           |
-|            |           |             |          |                         |                    |
+|      Message Chains      |      Clase     |      [BoardUtils](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/BoardUtils.java#L93)       |    93-122      |            CBO, RPC             |         PMD           |
+|  Message Chains          |  Sentencia         |   [Alliance](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/Alliance.java#L103)          |  103      |  LawOfDemeter                       |        PMD       |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
