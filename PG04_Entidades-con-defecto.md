@@ -2,14 +2,16 @@ En este apartado se presentan un conjunto de entidades de código con defectos i
 Para la identificación de defectos se utilizan herramientas específicas (InCode y PMD), herramientas de medición y valores umbrales (SourceMeter y RefactorIT) e inspecciones de código manual.
 
 Por cada instancia del defecto identificada se debe crear una fila con la siguiente información:
-C1: Nombre del defecto.
-C2: Tipo de la entidad [subsistema|clase|método].
-C3: Nombre único (cualificado) de la entidad anómala. Un mismo defecto puede involucrar varias entidades, una fila por cada una. 
-C4: Rango de líneas de código donde aparece e hiperenlace al código fuente de la entidad del repositorio público  
-C5: Conjunto de métricas e intervalos utilizados para su identificación si existen.
-C6: Otras consultas aplicadas para la detección.
+
+- **C1**: Nombre del defecto.
+- **C2**: Tipo de la entidad [_subsistema_ | _clase_ | _método_].
+- **C3**: Nombre único (cualificado) de la entidad anómala. Un mismo defecto puede involucrar varias entidades, una fila por cada una. 
+- **C4**: Rango de líneas de código donde aparece e hiperenlace al código fuente de la entidad del repositorio público  
+- **C5**: Conjunto de métricas e intervalos utilizados para su identificación si existen.
+- **C6**: Otras consultas aplicadas para la detección.
 
 ### Paquetes con defectos
+***
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
 |            |           |             |          |                         |                    |
@@ -20,15 +22,15 @@ C6: Otras consultas aplicadas para la detección.
 |            |           |             |          |                         |                    |
                          
 ### Clases con defectos
-
+***
 
 **Defectos dentro de clases- Medibles**
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|     Comments   |     Clase      |      [ChessBitSet](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/ChessBitSet.java#L4)     |  4-38      |         Visto en codigo                |        PMD            |
-|     Large Class       |      Clase     |       [PGNUtilities](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/pgn/PGNUtilities.java#L1)      |   1-298     |   Visto en código        |          PMD          |
-| Long Method           |    Método       | [BitBoard.calculateBishopLegals()](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoard.java#L986)            |  986–1067        |   CyclomaticComplexity=14   | PMD          |
+|     Comments   |     Clase      |      [ChessBitSet](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/ChessBitSet.java#L4)     |  4 - 38      |         Visto en código                |        PMD            |
+|     Large Class       |      Clase     |       [PGNUtilities](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/pgn/PGNUtilities.java#L1)      |   1 - 298     |   Visto en código        |          PMD          |
+| Long Method           |    Método       | [BitBoard.calculateBishopLegals()](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoard.java#L986)            |  986 – 1067        |   CyclomaticComplexity=14   | PMD          |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -37,7 +39,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|      God Class      |     Clase	      |       [PGNUtilities](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/pgn/PGNUtilities.java#L1)      |      Conjunto completo de la clase    |           WMC ATFD TCC              |           PMD         |
+|      God Class      |     Clase	      |       [PGNUtilities](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/pgn/PGNUtilities.java#L1)      |      Conjunto completo de la clase    |           WMC, ATFD, TCC              |           PMD         |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -50,7 +52,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|      Duplicated Code      |      Método	     |     [BitBoard.calculateKnightLegals()](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoard.java#L1077)        |     1077-1165     |            VG, LC             |          PMD          |
+|      Duplicated Code      |      Método	     |     [BitBoard.calculateKnightLegals()](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoard.java#L1077-L1173)        |     1077 - 1173     |            VG, LC             |          PMD e inCode          |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -75,19 +77,17 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|      Data Class	      |     Clase      |      [MoveTransition](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/MoveTransition.java#L5)       |    5     |           WMC, LCOM y NOA              |         PMD           |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|  Data Class | Clase | [MoveTransition](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/MoveTransition.java#L5) | 5 | WMC, LCOM y NOA | PMD e inCode |
+| Data Clump | Método | [Move.CastleMove()](http://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java#L364-L375) | 364 - 375 | NP | inCode |
+| Data Clump | Método | [Move.KingSideCastleMove()](http://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java#L427-L435) | 427 - 435 | NP | inCode |
+| Data Clump | Método | [Move.QueenSideCastleMove()](http://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java#L459-L467) | 459 - 467 | NP | inCode |
 
 
 **Defectos entre clases – Herencia**
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
+| Tradition Breaker | Clase | [Move](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java#L287-L321) | 287 - 321 | N/A | inCode |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -99,7 +99,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|      Message Chains      |      Clase     |      [BoardUtils](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/BoardUtils.java#L93)       |    93-122      |            CBO, RPC             |         PMD           |
+|      Message Chains      |      Clase     |      [BoardUtils](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/BoardUtils.java#L93)       |    93 - 122      |            CBO, RPC             |         PMD           |
 |  Message Chains          |  Sentencia         |   [Alliance](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/Alliance.java#L103)          |  103      |  LawOfDemeter                       |        PMD       |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -133,6 +133,7 @@ C6: Otras consultas aplicadas para la detección.
 
 
 ### Métodos con defectos
+***
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
