@@ -13,10 +13,10 @@ Por tanto, usar estas dos herramientas acelera la detección de problemas y guí
 
 ***
 ### ¿Es objetiva la identificación de defectos mediante reglas de detección? Es decir ¿la regla de detección puede identificar falsos positivos en las entidades de código?
-
+La identificación de defectos mediante reglas de detección es parcialmente objetiva, ya que se basa en patrones y métricas definidos que permiten aplicar las reglas de forma consistente. Sin embargo, estas herramientas pueden generar falsos positivos, es decir, identificar como defectuosas entidades de código que en realidad no presentan un problema real en su contexto. Por tanto, aunque las reglas son técnicas y automatizadas, su interpretación requiere juicio humano para confirmar si el defecto es relevante o no.
 ***
 ### ¿Ayudan las métricas a localizar defectos de código?
-
+Sí, las métricas son una herramienta útil para localizar posibles defectos de código, ya que proporcionan datos cuantitativos que permiten identificar entidades anómalas, como métodos excesivamente largos, clases demasiado grandes o estructuras con alta complejidad. Estas métricas funcionan como indicadores de riesgo ayudando a enfocar la revisión en áreas problemáticas. Sin embargo, por sí solas no prueban la existencia de un defecto, sino que deben complementarse con análisis cualitativo.
 ***
 ### ¿Todos los defectos de código pueden ser localizados con métricas de código? Indica algún ejemplo de los obtenidos después de realizar la práctica
 
